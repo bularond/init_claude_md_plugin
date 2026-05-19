@@ -1,0 +1,13 @@
+{
+  "name": "init-claude-md",
+  "owner": {
+    "name": "bularond"
+  },
+  "plugins": [
+    {
+      "name": "init-claude-md",
+      "source": "./",
+      "description": "Initialize language-specific CLAUDE.md files from prebuilt templates"
+    }
+  ]
+}

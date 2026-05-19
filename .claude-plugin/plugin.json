@@ -1,0 +1,8 @@
+{
+  "name": "init-claude-md",
+  "version": "0.1.0",
+  "description": "Initialize language-specific CLAUDE.md files from prebuilt templates",
+  "author": {
+    "name": "bularond"
+  }
+}
